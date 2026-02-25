@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="#F6FFF2">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <EditText
+            android:id="@+id/etProductName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Product Name"
+            android:backgroundTint="#A5D6A7"
+            android:textColor="#388E3C"
+            android:layout_marginBottom="12dp"/>
+
+        <EditText
+            android:id="@+id/etProductPrice"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Price"
+            android:inputType="numberDecimal"
+            android:backgroundTint="#A5D6A7"
+            android:textColor="#388E3C"
+            android:layout_marginBottom="12dp"/>
+
+        <EditText
+            android:id="@+id/etProductCategory"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Category"
+            android:backgroundTint="#A5D6A7"
+            android:textColor="#388E3C"
+            android:layout_marginBottom="12dp"/>
+
+        <EditText
+            android:id="@+id/etProductStock"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Stock"
+            android:inputType="number"
+            android:backgroundTint="#A5D6A7"
+            android:textColor="#388E3C"
+            android:layout_marginBottom="12dp"/>
+
+        <EditText
+            android:id="@+id/etProductImageUrl"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Image URL"
+            android:backgroundTint="#A5D6A7"
+            android:textColor="#388E3C"
+            android:layout_marginBottom="12dp"/>
+
+        <EditText
+            android:id="@+id/etProductDescription"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Unit (e.g., 1kg, 500g)"
+            android:backgroundTint="#A5D6A7"
+            android:textColor="#388E3C"
+            android:layout_marginBottom="12dp"/>
+    </LinearLayout>
+</ScrollView>

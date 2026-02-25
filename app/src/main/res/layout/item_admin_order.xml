@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="12dp"
+    android:background="#FAFAFA"
+    android:layout_marginBottom="8dp"
+    android:elevation="1dp">
+
+    <TextView
+        android:id="@+id/tvAdminOrderId"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Order #123"
+        android:textColor="#388E3C"
+        android:textSize="16sp"
+        android:fontFamily="sans-serif-medium"/>
+
+    <TextView
+        android:id="@+id/tvAdminOrderStatus"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Status: Placed"
+        android:textColor="#6D4C41"
+        android:textSize="14sp"
+        android:layout_marginTop="2dp"/>
+
+    <TextView
+        android:id="@+id/tvAdminOrderPaymentType"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Payment: UPI"
+        android:textColor="#388E3C"
+        android:textSize="14sp"
+        android:layout_marginTop="2dp"/>
+
+    <TextView
+        android:id="@+id/tvAdminOrderTimestamp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Time: 01 Jan 2024 12:00"
+        android:textColor="#757575"
+        android:textSize="12sp"
+        android:layout_marginTop="2dp"/>
+
+    <TextView
+        android:id="@+id/tvAdminOrderSplitInfo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Split: 3 x ₹100.00"
+        android:textColor="#388E3C"
+        android:textSize="13sp"
+        android:layout_marginTop="2dp"/>
+
+    <Button
+        android:id="@+id/btnChangeOrderStatus"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Change Status"
+        android:backgroundTint="#A5D6A7"
+        android:textColor="#388E3C"
+        android:layout_marginTop="8dp"/>
+
+</LinearLayout>
